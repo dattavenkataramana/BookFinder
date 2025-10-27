@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 160" width="320" height="160" role="img" aria-label="BK Tech">
+  <defs>
+    <linearGradient id="bgTech" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e3a8a"/>
+      <stop offset="100%" stop-color="#3b82f6"/>
+    </linearGradient>
+    <linearGradient id="textTech" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#93c5fd"/>
+      <stop offset="100%" stop-color="#60a5fa"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="160" rx="20" fill="url(#bgTech)" />
+  <line x1="20" y1="140" x2="300" y2="20" stroke="#60a5fa" stroke-opacity="0.15" stroke-width="2"/>
+  <text x="50%" y="62%" text-anchor="middle" font-family="Rajdhani, sans-serif" font-weight="800" font-size="85" fill="url(#textTech)">AG</text>
+</svg>
